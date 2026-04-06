@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KHANA HUB - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #ff6b35, #ff8c42);
+            color: white;
+            border-radius: 10px 10px 0 0;
+            margin: -20px -20px 30px -20px;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+        
+        h2 {
+            color: #ff6b35;
+            border-bottom: 3px solid #ff6b35;
+            padding-bottom: 12px;
+            margin-top: 40px;
+            margin-bottom: 25px;
+            font-size: 1.6em;
+            font-weight: 600;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        h2::before {
+            content: '??';
+            margin-right: 10px;
+            font-size: 0.9em;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 18px;
+            font-size: 1.3em;
+            font-weight: 600;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        h3::before {
+            content: '??';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.9em;
+        }
+        
+        ul {
+            margin-left: 30px;
+            margin-bottom: 25px;
+            list-style-type: none;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            padding-left: 15px;
+            position: relative;
+            line-height: 1.7;
+            transition: all 0.3s ease;
+        }
+        
+        li::before {
+            content: '?';
+            position: absolute;
+            left: -15px;
+            top: 0;
+            color: #ff6b35;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        li:hover {
+            background-color: #fff8f3;
+            padding-left: 20px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #fff3cd, #ffe8a1);
+            padding: 20px;
+            border-left: 5px solid #ffc107;
+            margin: 25px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(255, 193, 7, 0.2);
+            position: relative;
+        }
+        
+        .highlight::before {
+            content: '??';
+            position: absolute;
+            left: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #ffc107;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #e8f5e8, #d4edda);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+            border-left: 5px solid #28a745;
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.2);
+            position: relative;
+        }
+        
+        .contact-box::before {
+            content: '??';
+            position: absolute;
+            left: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #28a745;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+        
+        .contact-box h3 {
+            color: #155724;
+            margin-top: 0;
+            border-bottom: 2px solid #28a745;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .contact-box p {
+            margin: 8px 0;
+            font-weight: 500;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 25px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 10px;
+            color: #495057;
+            font-style: italic;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: 1px solid #dee2e6;
+        }
+        
+        .footer p {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+        
+        .footer p:first-child {
+            font-weight: 600;
+            color: #ff6b35;
+            font-size: 1.1em;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+                margin: 10px;
+            }
+            
+            .header {
+                margin: -15px -15px 20px -15px;
+                padding: 25px 0;
+            }
+            
+            .header h1 {
+                font-size: 2.2em;
+            }
+            
+            h2 {
+                font-size: 1.4em;
+            }
+            
+            h3 {
+                font-size: 1.2em;
+                padding-left: 20px;
+            }
+            
+            ul {
+                margin-left: 20px;
+            }
+            
+            li {
+                padding-left: 10px;
+            }
+            
+            li:hover {
+                padding-left: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>KHANA HUB</h1>
+            <p>Privacy Policy</p>
+            <p><strong>Last Updated:</strong> April 6, 2026</p>
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>Welcome to KHANA HUB. We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, share, and protect your information when you use our food ordering mobile application.</p>
+
+        <h2>2. Information We Collect</h2>
+        
+        <h3>2.1 Personal Information</h3>
+        <ul>
+            <li><strong>Name and Contact Details:</strong> First name, last name, phone number</li>
+            <li><strong>Delivery Information:</strong> Delivery address for order fulfillment</li>
+            <li><strong>Account Information:</strong> User ID (generated), login status</li>
+        </ul>
+
+        <h3>2.2 Order Information</h3>
+        <ul>
+            <li><strong>Food Preferences:</strong> Items you order, special requests</li>
+            <li><strong>Order History:</strong> Previous orders, order timing, payment method</li>
+            <li><strong>Location Data:</strong> Current location (with your consent) for delivery</li>
+        </ul>
+
+        <h3>2.3 Technical Information</h3>
+        <ul>
+            <li><strong>Device Information:</strong> Device type, operating system version</li>
+            <li><strong>Usage Data:</strong> How you interact with our app, crash reports</li>
+            <li><strong>Location Services:</strong> GPS coordinates when you use location features</li>
+        </ul>
+
+        <h2>3. How We Use Your Information</h2>
+        
+        <h3>3.1 Order Processing</h3>
+        <ul>
+            <li>Process and deliver your food orders</li>
+            <li>Communicate order status and delivery updates</li>
+            <li>Handle payments and refunds</li>
+        </ul>
+
+        <h3>3.2 Service Improvement</h3>
+        <ul>
+            <li>Personalize your experience with KHANA HUB</li>
+            <li>Improve our app functionality and user interface</li>
+            <li>Analyze usage patterns to enhance our services</li>
+        </ul>
+
+        <h3>3.3 Communication</h3>
+        <ul>
+            <li>Send order confirmations and delivery updates</li>
+            <li>Respond to your customer service inquiries</li>
+            <li>Share important app updates (with your consent)</li>
+        </ul>
+
+        <h3>3.4 Location Services</h3>
+        <ul>
+            <li>Provide accurate delivery estimates</li>
+            <li>Help delivery partners locate you efficiently</li>
+            <li>Enable real-time order tracking</li>
+        </ul>
+
+        <h2>4. Data Storage and Security</h2>
+        
+        <h3>4.1 Cloud Storage</h3>
+        <ul>
+            <li>Your data is stored securely on Google Firebase Firestore</li>
+            <li>We implement industry-standard encryption protocols</li>
+            <li>Regular security audits and updates</li>
+        </ul>
+
+        <h3>4.2 Local Storage</h3>
+        <ul>
+            <li>Limited data stored on your device for offline functionality</li>
+            <li>User preferences and login status cached locally</li>
+            <li>All local data is encrypted where possible</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>Security Commitment:</strong> We take data security seriously and use appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.
+        </div>
+
+        <h2>5. Data Sharing and Disclosure</h2>
+        
+        <h3>5.1 Service Providers</h3>
+        <ul>
+            <li><strong>Firebase/Google:</strong> Cloud storage and authentication services</li>
+            <li><strong>Payment Processors:</strong> Secure payment processing</li>
+            <li><strong>Delivery Partners:</strong> For order fulfillment (name, phone, address only)</li>
+        </ul>
+
+        <h3>5.2 Legal Requirements</h3>
+        <ul>
+            <li>We may share your information if required by law</li>
+            <li>To protect our rights, property, or safety</li>
+            <li>To prevent fraud or illegal activities</li>
+        </ul>
+
+        <h3>5.3 Business Transfers</h3>
+        <ul>
+            <li>In case of merger, acquisition, or sale of assets</li>
+            <li>You will be notified of any such transfer</li>
+        </ul>
+
+        <h2>6. Your Rights and Choices</h2>
+        
+        <h3>6.1 Access and Correction</h3>
+        <ul>
+            <li>View and update your personal information anytime</li>
+            <li>Delete your account and associated data</li>
+            <li>Request a copy of your data</li>
+        </ul>
+
+        <h3>6.2 Location Services</h3>
+        <ul>
+            <li>Enable/disable location tracking in app settings</li>
+            <li>Grant/deny location permissions on your device</li>
+            <li>Location data is only collected with explicit consent</li>
+        </ul>
+
+        <h3>6.3 Communication Preferences</h3>
+        <ul>
+            <li>Opt-out of marketing communications</li>
+            <li>Manage notification preferences</li>
+            <li>Unsubscribe from promotional emails</li>
+        </ul>
+
+        <h2>7. Data Retention</h2>
+        
+        <h3>7.1 Order History</h3>
+        <ul>
+            <li>Order data retained for 6 months for customer service</li>
+            <li>Extended retention required for legal compliance</li>
+            <li>Personal data anonymized after retention period</li>
+        </ul>
+
+        <h3>7.2 Account Data</h3>
+        <ul>
+            <li>Account data retained until you delete your account</li>
+            <li>Inactive accounts deleted after 2 years of inactivity</li>
+        </ul>
+
+        <h2>8. Children's Privacy</h2>
+        <ul>
+            <li>Our app is not intended for children under 13</li>
+            <li>We do not knowingly collect information from children</li>
+            <li>Parents can request removal of their child's information</li>
+        </ul>
+
+        <h2>9. International Data Transfers</h2>
+        <ul>
+            <li>Your data may be processed outside your country</li>
+            <li>We ensure adequate protection for international transfers</li>
+            <li>Comply with applicable data protection laws</li>
+        </ul>
+
+        <h2>10. Changes to This Policy</h2>
+        <ul>
+            <li>We may update this Privacy Policy periodically</li>
+            <li>Significant changes will be communicated via app notification</li>
+            <li>Continued use of the app constitutes acceptance of changes</li>
+        </ul>
+
+        <h2>11. Contact Information</h2>
+        <div class="contact-box">
+            <h3>For privacy-related inquiries, please contact us:</h3>
+            <p><strong>App Name:</strong> KHANA HUB</p>
+            <p><strong>Restaurant:</strong> Sardar Ji Vashno Rasoi</p>
+            <p><strong>Email:</strong> freefirtv581@gmail.com</p>
+            <p><strong>Phone:</strong> 8307248147</p>
+            <p><strong>Address:</strong> Ratia Rd Tahasil Gali Kullan</p>
+        </div>
+
+        <h2>12. Specific to KHANA HUB Features</h2>
+        
+        <h3>12.1 Real-time Order Tracking</h3>
+        <ul>
+            <li>Location data used only for active orders</li>
+            <li>Tracking stops when order is delivered</li>
+            <li>Location history is not stored permanently</li>
+        </ul>
+
+        <h3>12.2 Special Orders</h3>
+        <ul>
+            <li>Advance order information stored for scheduling</li>
+            <li>Personal preferences remembered for convenience</li>
+            <li>Can be deleted upon request</li>
+        </ul>
+
+        <h3>12.3 User Reviews and Feedback</h3>
+        <ul>
+            <li>Reviews may be displayed publicly (name only)</li>
+            <li>Contact information never shared publicly</li>
+            <li>Can edit or delete your reviews anytime</li>
+        </ul>
+
+        <div class="footer">
+            <p><strong>This Privacy Policy is designed to be transparent and easy to understand. If you have any questions about how we handle your data, please don't hesitate to contact us.</strong></p>
+            <p>By using KHANA HUB, you acknowledge that you have read, understood, and agree to this Privacy Policy.</p>
+        </div>
+    </div>
+</body>
+</html>
